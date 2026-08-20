@@ -1,0 +1,5 @@
+**/node_modules/
+**/.angular/
+**/dist/
+**/.idea/
+/**/unit_test_result.json
